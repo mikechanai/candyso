@@ -13,5 +13,8 @@ window.COMICS = [
     pages:4, stage:"怪談第三話" },
   { id:"mm-c005", code:"MM-C005", title:"辦公室 IT 怪談 第四話：陌生登入提示",
     series:"辦公室 IT 怪談", desc:"大結局：陌生登入提示，唔好亂批准！",
-    pages:4, stage:"怪談大結局" }
+    pages:4, stage:"怪談大結局" },
+  { id:"mm-c006", code:"MM-C006", title:"辦公室 IT 怪談 第二季第一話：會議室螢幕自己開",
+    series:"辦公室 IT 怪談 第二季", desc:"第二季開播：會議室冇人，螢幕自己開咗？Candy 同米米查出真相——走之前，記得斷開投屏。",
+    pages:4, stage:"第二季第一話" }
 ];
