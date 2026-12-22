@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>寫信畀 Candy｜投稿 IT 煩惱</title>
+<meta name="description" content="投稿你嘅 IT 煩惱，Candy SO 會揀合適嘅問題，用漫畫答你。">
+<meta property="og:title" content="寫信畀 Candy｜投稿 IT 煩惱">
+<meta property="og:description" content="投稿你嘅 IT 煩惱，Candy SO 會揀合適嘅問題，用漫畫答你。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://candyso.com/mailbox.html">
+<meta property="og:image" content="https://candyso.com/assets/img/candy-hero.webp">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span>Candy</span> 信箱</a>
+<nav>
+<a href="index.html">首頁</a><a href="comics.html">漫畫庫</a>
+<a href="mailbox.html">寫信畀 Candy</a><a href="characters.html">角色介紹</a>
+<a href="about.html">關於</a>
+</nav></div></header>
+
+<main class="wrap"><section>
+<h2 class="sec">寫信畀 Candy</h2>
+<p class="sub">講低你遇到嘅 IT 煩惱：發生咩事、幾時發生、你試過咩。Candy 會揀合適嘅投稿，畫成漫畫公開回答。</p>
+<form class="mail" id="mail-form" novalidate>
+<div class="field"><label for="f-name">點稱呼你？</label>
+<input type="text" id="f-name" maxlength="40" placeholder="例：阿 May／行政部同事" autocomplete="name">
+<div class="err" id="e-name">請填稱呼，化名都得。</div></div>
+<div class="field"><label for="f-email">電郵 <span class="opt">（選填，方便 Candy 回覆你）</span></label>
+<input type="email" id="f-email" maxlength="80" placeholder="you@example.com" autocomplete="email">
+<div class="err" id="e-email">電郵格式好似唔啱，檢查吓。</div></div>
+<div class="field"><label for="f-msg">你嘅 IT 煩惱</label>
+<textarea id="f-msg" maxlength="2000" placeholder="例：公司部列印機成日半夜自己印嘢，朝早返到成枱都係紙……"></textarea>
+<div class="err" id="e-msg">寫多兩句啦，至少 10 個字，先知發生咩事。</div></div>
+<div class="field check"><input type="checkbox" id="f-consent">
+<label for="f-consent" style="font-weight:600">我同意 Candy 將我嘅煩惱（匿名處理後）畫成漫畫公開分享。</label></div>
+<button class="btn" type="submit">寄出畀 Candy ✉</button>
+</form>
+<div class="success" id="form-success"></div>
+<div class="note"><strong>私隱小提示：</strong>唔好投稿密碼、驗證碼、身份證號碼或者公司機密資料。公開之前，Candy 會將稱呼同內容匿名處理，唔會公開你嘅電郵。</div>
+</section></main>
+<footer class="site"><div class="wrap cols">
+<div><strong>Candy 信箱</strong><br><span class="small">IT 煩惱，寫信畀 Candy。</span></div>
+<div><a href="comics.html">漫畫庫</a> · <a href="mailbox.html">投稿</a> · <a href="characters.html">角色介紹</a></div>
+<div class="small">© 2026 MM Technology Limited<br><a href="https://mmtechhk.com" rel="noopener">mmtechhk.com</a></div>
+</div></footer>
+<script src="js/config.js"></script>
+<script src="js/comics-data.js"></script>
+<script src="js/main.js"></script>
+</body></html>
